@@ -1,0 +1,11 @@
+# app-ads.txt for Stozer Play
+# Paste the lines from each ad network's dashboard below, one per line, without a leading "#".
+# Format: ad system domain, publisher ID, DIRECT or RESELLER, certification ID (optional)
+
+# --- Google AdMob ---
+
+# --- AppLovin / MAX ---
+
+# --- Unity Ads ---
+
+# --- Mintegral ---

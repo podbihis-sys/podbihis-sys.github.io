@@ -22,7 +22,7 @@ Jeder Push auf `main` aktualisiert die Website.
 
 ## 2. Vor dem Eintragen in den Stores
 
-- [ ] `imprint.html`: alle gelb markierten `[Platzhalter]` ersetzen, auf Englisch **und** Deutsch.
+- [ ] `imprint.html`: Vor- und Nachnamen (oder Firma mit Rechtsform) des Betreibers ergänzen, auf Englisch **und** Deutsch.
 - [ ] `privacy.html`: prüfen, ob alles zum fertigen Spiel passt, am besten auch rechtlich prüfen lassen. Die Seite verspricht unter anderem:
   - Einwilligungsabfrage in EWR, Großbritannien und der Schweiz, auf iOS zusätzlich die Tracking-Abfrage
   - Die Einwilligung lässt sich in den Einstellungen des Spiels ändern

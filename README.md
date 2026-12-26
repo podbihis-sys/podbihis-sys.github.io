@@ -22,7 +22,8 @@ Jeder Push auf `main` aktualisiert die Website.
 
 ## 2. Vor dem Eintragen in den Stores
 
-- [ ] `imprint.html`: Vor- und Nachnamen (oder Firma mit Rechtsform) des Betreibers ergänzen, auf Englisch **und** Deutsch.
+- [ ] `imprint.html`: Geschäftsführer, Registergericht und Registernummer der d.o.o. ergänzen, auf Englisch **und** Deutsch.
+- [ ] `privacy.html`: Vertreter in der EU (Art. 27 DSGVO) klären und in Abschnitt 1 ergänzen.
 - [ ] `privacy.html`: prüfen, ob alles zum fertigen Spiel passt, am besten auch rechtlich prüfen lassen. Die Seite verspricht unter anderem:
   - Einwilligungsabfrage in EWR, Großbritannien und der Schweiz, auf iOS zusätzlich die Tracking-Abfrage
   - Die Einwilligung lässt sich in den Einstellungen des Spiels ändern
